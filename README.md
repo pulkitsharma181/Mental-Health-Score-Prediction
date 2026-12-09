@@ -48,7 +48,7 @@ The goal is to explore the relationship between students' digital habits and men
 ## ⚙️ Installation
 
 1. Clone the repository:
-   `git clone YOUR_REPOSITORY_URL`
+   `git clone https://github.com/pulkitsharma181/Mental-Health-Score-Prediction
 
 2. Navigate to the project:
    `cd Mental-Health-Score-Prediction`
